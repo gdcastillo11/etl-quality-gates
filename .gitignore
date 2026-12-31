@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local batch files (keep the empty folders)
+data/incoming/*
+data/archive/*
+!data/incoming/.gitkeep
+!data/archive/.gitkeep
